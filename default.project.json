@@ -1,0 +1,48 @@
+{
+  "name": "Roblox-Survival-game",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Shared": {
+        "$path": "src/Shared"
+      },
+      "UI": {
+        "$path": "src/UI"
+      },
+      "Remotes": {
+        "$className": "Folder"
+      }
+    },
+    "ServerScriptService": {
+      "Server": {
+        "$path": "src/Server"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Client": {
+          "$path": "src/Client"
+        }
+      }
+    },
+    "Workspace": {
+      "$properties": {
+        "FilteringEnabled": true
+      },
+      "Lobby": {
+        "$className": "Folder"
+      },
+      "Maps": {
+        "$className": "Folder"
+      },
+      "MapTemplates": {
+        "$className": "Folder"
+      }
+    },
+    "SoundService": {
+      "$properties": {
+        "AmbientReverb": "City"
+      }
+    }
+  }
+}

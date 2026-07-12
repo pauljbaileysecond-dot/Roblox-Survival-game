@@ -1,0 +1,27 @@
+local RemoteNames = {
+	VoteMap = "VoteMap",
+	RoleAssigned = "RoleAssigned",
+	RequestAttack = "RequestAttack",
+	UpdateInventory = "UpdateInventory",
+	PurchaseSkin = "PurchaseSkin",
+	EquipSkin = "EquipSkin",
+	RoundStateChanged = "RoundStateChanged",
+	UpdateCoins = "UpdateCoins",
+	Announce = "Announce",
+	WarnPlayer = "WarnPlayer",
+	OwnerCommand = "OwnerCommand",
+	OwnerActionLog = "OwnerActionLog",
+	OwnerStatus = "OwnerStatus",
+	AdminCommand = "AdminCommand",
+	AdminActionLog = "AdminActionLog",
+	AdminStatus = "AdminStatus",
+	PromoteAdmin = "PromoteAdmin",
+	DemoteAdmin = "DemoteAdmin",
+	RequestSprint = "RequestSprint",
+	OpenDoor = "OpenDoor",
+	EscapeTriggered = "EscapeTriggered",
+	PlayerEliminated = "PlayerEliminated",
+	StaffPM = "StaffPM",
+}
+
+return RemoteNames
